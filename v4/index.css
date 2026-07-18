@@ -44,7 +44,7 @@ header {
     display: grid;
     /* grid-template-columns: 6mm 25% auto 35mm; */
     /* grid-template-columns: 6mm 33% auto; */
-    grid-template-columns: 6mm 25% auto 40mm;
+    grid-template-columns: 6mm 25% auto 30mm;
     break-inside: avoid;
 }
 #container > .row > *, #container > .extra  > * {
