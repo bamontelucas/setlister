@@ -218,6 +218,7 @@ function entryRowHtml(e, idx, total) {
 function renderPrintArea() {
   const sl = editSl;
   const area = $('#print-area');
+  if (!sl || !area) return;
   const headerText = `${sl.local} - ${dateBR(sl.date)}`;
   let musicIdx = 0;
   const rows = [];
