@@ -1,0 +1,229 @@
+{
+  "id": "vitrola-2025-05-03",
+  "local": "Vitrola",
+  "date": "2025-05-03",
+  "entries": [
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m014"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m057"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m060"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m029"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m047"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m028"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m100"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m095"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m120"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m001"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m118"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m026"
+    },
+    {
+      "type": "music",
+      "obs": "Lucas ½ TOM",
+      "extra": false,
+      "musicId": "m109"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m059"
+    },
+    {
+      "type": "music",
+      "obs": "1 TOM",
+      "extra": false,
+      "color": "blue",
+      "musicId": "m061"
+    },
+    {
+      "type": "music",
+      "obs": "1 TOM",
+      "extra": false,
+      "color": "blue",
+      "musicId": "m122"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m140"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m129"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m133"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m031"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m132"
+    },
+    {
+      "type": "music",
+      "obs": "VS ½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m098"
+    },
+    {
+      "type": "music",
+      "obs": "VS",
+      "extra": false,
+      "musicId": "m121"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m110"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m049"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m024"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m141"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m019"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m142"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m123"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m025"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m119"
+    },
+    {
+      "type": "music",
+      "obs": "1 TOM",
+      "extra": false,
+      "color": "blue",
+      "musicId": "m097"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m015"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m046"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+/* Área de impressão do setlist — só visível em @media print */
+.print-area {
+    display: none;
+}
+
+@page {
+    size: A4;
+    margin: 6mm;
+}
+
+@media print {
+    #topbar,
+    #view > *:not(.print-area) {
+        display: none !important;
+    }
+
+    .print-area {
+        display: block;
+    }
+
+    .print-area > header {
+        width: 100%;
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.5em;
+        padding-bottom: 0.75em;
+    }
+
+    #print-header,
+    .print-area .row,
+    .print-area .extra {
+        border: 1px solid #eee;
+        display: grid;
+        grid-template-columns: 6mm 25% auto 30mm;
+        break-inside: avoid;
+    }
+
+    #print-header {
+        width: 99%;
+        font-size: 0.9em;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    #print-header > *,
+    .print-area .row > *,
+    .print-area .extra > * {
+        padding-left: 0.25em;
+        padding-right: 0.25em;
+    }
+
+    #print-container {
+        display: grid;
+        grid-template-columns: 99%;
+        height: 515mm;
+    }
+
+    .print-area .row > *,
+    .print-area .extra > * {
+        break-inside: avoid;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        padding-left: 0.25em;
+        padding-right: 0.25em;
+        break-inside: avoid-page;
+        align-self: center;
+    }
+
+    .print-area .no {
+        font-size: 0.7em;
+    }
+
+    .print-area .artist {
+        text-transform: capitalize;
+        font-size: 1.1em;
+    }
+
+    .print-area .title {
+        text-transform: uppercase;
+        font-size: 1.5em;
+    }
+
+    .print-area .obs {
+        font-size: 0.9em;
+        font-weight: bold;
+        white-space: initial;
+    }
+
+    .print-area .extra-separator {
+        text-align: center;
+        font-size: 0.7em;
+        align-self: end;
+    }
+
+    .print-area .extra {
+        font-size: 0.65em;
+    }
+
+    .print-area .separator {
+        font-size: 0.7em;
+        text-align: center;
+        margin: auto;
+        color: #555;
+    }
+
+    .print-area .break {
+        display: none;
+    }
+}

@@ -1,0 +1,266 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #222;
+}
+
+body {
+    margin: 0;
+    background: #f4f4f6;
+}
+
+/* ---------- topbar ---------- */
+#topbar {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding: 0.6em 1em;
+    background: #2b2f36;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+#topbar strong {
+    font-size: 1.1em;
+}
+
+#topbar nav {
+    display: flex;
+    gap: 0.5em;
+}
+
+#topbar nav a {
+    color: #cfd3da;
+    text-decoration: none;
+    padding: 0.2em 0.6em;
+    border-radius: 4px;
+}
+
+#topbar nav a:hover {
+    background: #3a3f48;
+    color: #fff;
+}
+
+#status {
+    margin-left: auto;
+    font-size: 0.85em;
+    color: #b9bec7;
+}
+
+#status code {
+    background: #3a3f48;
+    padding: 0.1em 0.35em;
+    border-radius: 3px;
+}
+
+.dot {
+    display: inline-block;
+    width: 0.6em;
+    height: 0.6em;
+    border-radius: 50%;
+    margin-right: 0.35em;
+}
+
+.dot.ok { background: #4caf50; }
+.dot.warn { background: #ff9800; }
+
+/* ---------- view ---------- */
+#view {
+    max-width: 1100px;
+    margin: 1em auto;
+    padding: 0 1em 3em;
+}
+
+h1 { font-size: 1.4em; }
+h2 { font-size: 1.05em; margin-top: 1.5em; }
+
+.toolbar {
+    display: flex;
+    gap: 0.5em;
+    align-items: center;
+    margin: 0.75em 0;
+    flex-wrap: wrap;
+}
+
+.spacer { flex: 1; }
+.hint { color: #777; font-size: 0.85em; }
+
+input, select {
+    font: inherit;
+    padding: 0.35em 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+}
+
+button {
+    font: inherit;
+    padding: 0.35em 0.8em;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+}
+
+button:hover { background: #eee; }
+button.primary { background: #2b2f36; color: #fff; border-color: #2b2f36; }
+button.primary:hover { background: #3a3f48; }
+button.danger { color: #b3261e; }
+button:disabled { opacity: 0.4; cursor: default; }
+
+a.link, button.link {
+    color: #1565c0;
+    text-decoration: none;
+    border: none;
+    background: none;
+    padding: 0 0.3em;
+    cursor: pointer;
+}
+
+a.link:hover, button.link:hover { text-decoration: underline; }
+button.link.danger { color: #b3261e; }
+
+/* ---------- tabelas ---------- */
+table.grid {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #ddd;
+    font-size: 0.9em;
+}
+
+table.grid th {
+    text-align: left;
+    padding: 0.4em 0.5em;
+    background: #eceef1;
+    border-bottom: 1px solid #ddd;
+}
+
+table.grid td {
+    padding: 0.15em 0.4em;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+
+table.grid input.cell {
+    width: 100%;
+    border: none;
+    padding: 0.3em 0.2em;
+    background: transparent;
+}
+
+table.grid input.cell:hover,
+table.grid input.cell:focus {
+    background: #f0f6ff;
+    outline: 1px solid #bcd;
+}
+
+table.grid .actions {
+    white-space: nowrap;
+    text-align: right;
+}
+
+/* ---------- editor de setlist ---------- */
+.ed-list {
+    background: #fff;
+    border: 1px solid #ddd;
+    max-width: 1000px;
+}
+
+.ed-row {
+    display: grid;
+    grid-template-columns: 2.2em 1fr 9em 8.5em 4.5em 7.5em;
+    gap: 0.4em;
+    align-items: center;
+    padding: 0.25em 0.5em;
+    border-bottom: 1px solid #eee;
+}
+
+.ed-row[draggable="true"] {
+    cursor: grab;
+}
+
+.ed-row.dragging {
+    opacity: 0.4;
+}
+
+.ed-row.drop-before {
+    box-shadow: inset 0 2px 0 #1565c0;
+}
+
+.ed-row.drop-after {
+    box-shadow: inset 0 -2px 0 #1565c0;
+}
+
+.color-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.2em;
+}
+
+.color-pick {
+    width: 2.2em;
+    height: 1.9em;
+    padding: 0.1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.ed-row.separator {
+    grid-template-columns: 1fr 7.5em;
+    background: #f6f6f8;
+}
+
+.ed-row .pos {
+    color: #999;
+    font-size: 0.8em;
+    text-align: right;
+}
+
+.ed-row input {
+    min-width: 0;
+    padding: 0.3em 0.4em;
+}
+
+.ed-row .sep-label {
+    font-style: italic;
+    color: #555;
+}
+
+.ed-row .extra-flag {
+    font-size: 0.8em;
+    color: #666;
+    white-space: nowrap;
+}
+
+.ed-btns {
+    display: flex;
+    gap: 0.15em;
+    justify-content: flex-end;
+}
+
+.ed-btns button {
+    padding: 0.1em 0.45em;
+    font-size: 0.85em;
+    border-color: transparent;
+    background: transparent;
+}
+
+.ed-btns button:hover { background: #e4e6ea; }
+
+@media (max-width: 800px) {
+    .ed-row {
+        grid-template-columns: 1.8em 1fr 6em 6em;
+    }
+    .ed-row .color-wrap,
+    .ed-row .extra-flag {
+        display: none;
+    }
+}

@@ -1,0 +1,217 @@
+{
+  "id": "napoleao-2026-07-18",
+  "local": "Napoleão",
+  "date": "2026-07-18",
+  "entries": [
+    {
+      "type": "music",
+      "obs": "½ TOM - VS",
+      "extra": false,
+      "musicId": "m042"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM - VS",
+      "extra": false,
+      "musicId": "m008"
+    },
+    {
+      "type": "music",
+      "obs": "VS",
+      "extra": false,
+      "musicId": "m006"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "musicId": "m031"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "musicId": "m104"
+    },
+    {
+      "type": "music",
+      "obs": "1 TOM",
+      "extra": false,
+      "musicId": "m028"
+    },
+    {
+      "type": "music",
+      "obs": "1+½ TOM",
+      "extra": false,
+      "musicId": "m061"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m026"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m024"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m101"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m012"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "musicId": "m118"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "musicId": "m035"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m107"
+    },
+    {
+      "type": "music",
+      "obs": "Danilo 1 TOM",
+      "extra": false,
+      "musicId": "m049"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m059"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "musicId": "m119"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m075"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m120"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m068"
+    },
+    {
+      "type": "music",
+      "obs": "Drop D",
+      "extra": false,
+      "musicId": "m080"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m038"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m084"
+    },
+    {
+      "type": "music",
+      "obs": "VS",
+      "extra": false,
+      "musicId": "m121"
+    },
+    {
+      "type": "music",
+      "obs": "1 TOM",
+      "extra": false,
+      "musicId": "m122"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m096"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "musicId": "m103"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m004"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m123"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m105"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m077"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m036"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m046"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m052"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m044"
+    }
+  ]
+}

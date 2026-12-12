@@ -1,0 +1,1088 @@
+[
+  {
+    "id": "m001",
+    "artist": "Aerosmith",
+    "title": "Pink",
+    "tuning": ""
+  },
+  {
+    "id": "m002",
+    "artist": "Audioslave",
+    "title": "Like a Stone",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m003",
+    "artist": "Bad Wolves",
+    "title": "Zombie",
+    "tuning": ""
+  },
+  {
+    "id": "m004",
+    "artist": "Barão Vermelho",
+    "title": "Por você",
+    "tuning": ""
+  },
+  {
+    "id": "m005",
+    "artist": "Billy Idol",
+    "title": "Dancing With Myself",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m006",
+    "artist": "Billy Idol",
+    "title": "Eyes Without a Face",
+    "tuning": "VS"
+  },
+  {
+    "id": "m007",
+    "artist": "Black Sabbath",
+    "title": "Paranoid",
+    "tuning": "1 TOM"
+  },
+  {
+    "id": "m008",
+    "artist": "Bon Jovi",
+    "title": "It's My Life",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m009",
+    "artist": "Capital Inicial",
+    "title": "À Sua Maneira (De Música Ligeira)",
+    "tuning": ""
+  },
+  {
+    "id": "m010",
+    "artist": "Capital Inicial",
+    "title": "Eu vou estar",
+    "tuning": ""
+  },
+  {
+    "id": "m011",
+    "artist": "Capital Inicial",
+    "title": "Mais",
+    "tuning": ""
+  },
+  {
+    "id": "m012",
+    "artist": "Capital Inicial",
+    "title": "Natasha",
+    "tuning": ""
+  },
+  {
+    "id": "m013",
+    "artist": "Capital Inicial",
+    "title": "Primeiros Erros (Chove)",
+    "tuning": ""
+  },
+  {
+    "id": "m014",
+    "artist": "Capital Inicial",
+    "title": "Quatro Vezes Você",
+    "tuning": ""
+  },
+  {
+    "id": "m015",
+    "artist": "Cazuza",
+    "title": "Exagerado",
+    "tuning": ""
+  },
+  {
+    "id": "m016",
+    "artist": "Charlie Brown Jr.",
+    "title": "Lugar Ao Sol",
+    "tuning": "Lucas ½ tom"
+  },
+  {
+    "id": "m017",
+    "artist": "Charlie Brown Jr.",
+    "title": "Só Por Uma Noite",
+    "tuning": ""
+  },
+  {
+    "id": "m018",
+    "artist": "CPM 22",
+    "title": "Dias Atrás",
+    "tuning": ""
+  },
+  {
+    "id": "m019",
+    "artist": "CPM 22",
+    "title": "Não Sei Viver Sem Ter Você",
+    "tuning": ""
+  },
+  {
+    "id": "m020",
+    "artist": "Creed",
+    "title": "Don't Stop Dancing",
+    "tuning": ""
+  },
+  {
+    "id": "m021",
+    "artist": "Creed",
+    "title": "My Sacrifice",
+    "tuning": "DROP D"
+  },
+  {
+    "id": "m022",
+    "artist": "Creed",
+    "title": "One Last Breath",
+    "tuning": ""
+  },
+  {
+    "id": "m023",
+    "artist": "Creedence Clearwater Revival",
+    "title": "Have You Ever Seen The Rain",
+    "tuning": ""
+  },
+  {
+    "id": "m024",
+    "artist": "Depeche Mode",
+    "title": "Enjoy the Silence",
+    "tuning": ""
+  },
+  {
+    "id": "m025",
+    "artist": "Detonautas",
+    "title": "Quando O Sol Se For",
+    "tuning": ""
+  },
+  {
+    "id": "m026",
+    "artist": "Dire Straits",
+    "title": "Money For Nothing",
+    "tuning": ""
+  },
+  {
+    "id": "m027",
+    "artist": "Elvis Presley",
+    "title": "Suspicious Minds",
+    "tuning": ""
+  },
+  {
+    "id": "m028",
+    "artist": "Foo Fighters",
+    "title": "Learn to Fly",
+    "tuning": "1 TOM"
+  },
+  {
+    "id": "m029",
+    "artist": "Frejat",
+    "title": "Segredos",
+    "tuning": ""
+  },
+  {
+    "id": "m030",
+    "artist": "Green Day",
+    "title": "When I Come Around",
+    "tuning": "Lucas ½ TOM"
+  },
+  {
+    "id": "m031",
+    "artist": "Guns N' Roses",
+    "title": "Don't Cry",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m032",
+    "artist": "Guns N' Roses",
+    "title": "I used to love her",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m033",
+    "artist": "Guns N' Roses",
+    "title": "Knockin' On Heaven's Door",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m034",
+    "artist": "Guns N' Roses",
+    "title": "Used To Love Her",
+    "tuning": ""
+  },
+  {
+    "id": "m035",
+    "artist": "Ira!",
+    "title": "Envelheço na Cidade",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m036",
+    "artist": "Ira!",
+    "title": "Eu Quero Sempre Mais",
+    "tuning": ""
+  },
+  {
+    "id": "m037",
+    "artist": "Iron Maiden",
+    "title": "Wasting Love",
+    "tuning": ""
+  },
+  {
+    "id": "m038",
+    "artist": "Joey Ramone",
+    "title": "What a Wonderful World",
+    "tuning": ""
+  },
+  {
+    "id": "m039",
+    "artist": "Johnny Cash (U2)",
+    "title": "One",
+    "tuning": ""
+  },
+  {
+    "id": "m040",
+    "artist": "Jota Quest",
+    "title": "Fácil",
+    "tuning": ""
+  },
+  {
+    "id": "m041",
+    "artist": "Jota Quest",
+    "title": "Só Hoje",
+    "tuning": ""
+  },
+  {
+    "id": "m042",
+    "artist": "Kiss",
+    "title": "I Was Made For Lovin' You",
+    "tuning": "½ TOM - VS"
+  },
+  {
+    "id": "m043",
+    "artist": "Legiao Urbana",
+    "title": "Quando O Sol Bater Na Janela Do Teu Quarto",
+    "tuning": ""
+  },
+  {
+    "id": "m044",
+    "artist": "Legiao Urbana",
+    "title": "Tempo Perdido",
+    "tuning": ""
+  },
+  {
+    "id": "m045",
+    "artist": "Legião Urbana",
+    "title": "Que Pais É Este",
+    "tuning": ""
+  },
+  {
+    "id": "m046",
+    "artist": "Legião Urbana",
+    "title": "Será",
+    "tuning": ""
+  },
+  {
+    "id": "m047",
+    "artist": "Live",
+    "title": "Selling The Drama",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m048",
+    "artist": "Los Hermanos",
+    "title": "Anna Júlia",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m049",
+    "artist": "Lulu Santos",
+    "title": "Apenas Mais Uma De Amor",
+    "tuning": "Danilo 1 TOM"
+  },
+  {
+    "id": "m050",
+    "artist": "Lulu Santos",
+    "title": "Toda Forma de Amor",
+    "tuning": ""
+  },
+  {
+    "id": "m051",
+    "artist": "Lynyrd Skynyrd",
+    "title": "Simple Man",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m052",
+    "artist": "Mamonas Assassinas",
+    "title": "Robocop Gay",
+    "tuning": ""
+  },
+  {
+    "id": "m053",
+    "artist": "Mamonas Assassinas",
+    "title": "Chopis Centis",
+    "tuning": ""
+  },
+  {
+    "id": "m054",
+    "artist": "Marilyn Manson",
+    "title": "Sweet Dreams (Are Made Of This)",
+    "tuning": ""
+  },
+  {
+    "id": "m055",
+    "artist": "Metallica",
+    "title": "Nothing Else Matters",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m056",
+    "artist": "Metallica",
+    "title": "The Unforgiven II",
+    "tuning": ""
+  },
+  {
+    "id": "m057",
+    "artist": "Midnight Oil",
+    "title": "Beds Are Burning",
+    "tuning": ""
+  },
+  {
+    "id": "m058",
+    "artist": "Morrissey (The Pretenders)",
+    "title": "Back on the Chain Gang",
+    "tuning": ""
+  },
+  {
+    "id": "m059",
+    "artist": "Nando Reis",
+    "title": "All Star",
+    "tuning": ""
+  },
+  {
+    "id": "m060",
+    "artist": "Nenhum de Nós",
+    "title": "Astronauta de Mármore",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m061",
+    "artist": "Nirvana",
+    "title": "Come As You Are",
+    "tuning": "1+½ TOM"
+  },
+  {
+    "id": "m062",
+    "artist": "Nirvana",
+    "title": "The Man Who Sold The World",
+    "tuning": "Lucas ½ tom"
+  },
+  {
+    "id": "m063",
+    "artist": "Os Paralamas Do Sucesso",
+    "title": "Aonde Quer Que Eu Vá",
+    "tuning": ""
+  },
+  {
+    "id": "m064",
+    "artist": "Os Paralamas Do Sucesso",
+    "title": "Meu Erro",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m065",
+    "artist": "Os Paralamas Do Sucesso",
+    "title": "Track Track",
+    "tuning": ""
+  },
+  {
+    "id": "m066",
+    "artist": "Ozzy Osbourne",
+    "title": "Mama, I'm Coming Home",
+    "tuning": "1 TOM"
+  },
+  {
+    "id": "m067",
+    "artist": "Pearl Jam",
+    "title": "Black",
+    "tuning": ""
+  },
+  {
+    "id": "m068",
+    "artist": "Pearl Jam",
+    "title": "Last Kiss",
+    "tuning": ""
+  },
+  {
+    "id": "m069",
+    "artist": "Pearl Jam",
+    "title": "Soldier of Love",
+    "tuning": ""
+  },
+  {
+    "id": "m070",
+    "artist": "Pink Floyd",
+    "title": "Another Brick In The Wall (Part 2)",
+    "tuning": ""
+  },
+  {
+    "id": "m071",
+    "artist": "Pink Floyd",
+    "title": "Wish you were here",
+    "tuning": ""
+  },
+  {
+    "id": "m072",
+    "artist": "Pixies",
+    "title": "Here Comes Your Man",
+    "tuning": ""
+  },
+  {
+    "id": "m073",
+    "artist": "R.E.M.",
+    "title": "Losing My Religion",
+    "tuning": ""
+  },
+  {
+    "id": "m074",
+    "artist": "R.E.M.",
+    "title": "The One I Love",
+    "tuning": ""
+  },
+  {
+    "id": "m075",
+    "artist": "Raimundos",
+    "title": "A mais pedida",
+    "tuning": ""
+  },
+  {
+    "id": "m076",
+    "artist": "Raimundos",
+    "title": "I Saw You Saying (That You Say That You Saw)",
+    "tuning": ""
+  },
+  {
+    "id": "m077",
+    "artist": "Raimundos",
+    "title": "Mulher de fases",
+    "tuning": ""
+  },
+  {
+    "id": "m078",
+    "artist": "Ramones",
+    "title": "Pet Sematary",
+    "tuning": ""
+  },
+  {
+    "id": "m079",
+    "artist": "Ramones",
+    "title": "Poison Heart",
+    "tuning": ""
+  },
+  {
+    "id": "m080",
+    "artist": "Red Hot Chilli Peppers",
+    "title": "By The Way",
+    "tuning": "Drop D"
+  },
+  {
+    "id": "m081",
+    "artist": "Red Hot Chilli Peppers",
+    "title": "Californication",
+    "tuning": ""
+  },
+  {
+    "id": "m082",
+    "artist": "Red Hot Chilli Peppers",
+    "title": "Otherside",
+    "tuning": ""
+  },
+  {
+    "id": "m083",
+    "artist": "Roy Orbison",
+    "title": "Pretty Woman",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m084",
+    "artist": "Roy Orbison",
+    "title": "You Got It",
+    "tuning": ""
+  },
+  {
+    "id": "m085",
+    "artist": "Santana e Rob Thomas",
+    "title": "Smooth",
+    "tuning": ""
+  },
+  {
+    "id": "m086",
+    "artist": "Se Fosse Rock (Chitãozinho e Xororó)",
+    "title": "Evidências",
+    "tuning": ""
+  },
+  {
+    "id": "m087",
+    "artist": "Sidnei Magal",
+    "title": "O Meu Sangue Ferve Por Você",
+    "tuning": ""
+  },
+  {
+    "id": "m088",
+    "artist": "Sidnei Magal",
+    "title": "Sandra Rosa Madalena",
+    "tuning": ""
+  },
+  {
+    "id": "m089",
+    "artist": "Snow Patrol",
+    "title": "Chasing Cars",
+    "tuning": ""
+  },
+  {
+    "id": "m090",
+    "artist": "Steppenwolf",
+    "title": "Born To Be Wild",
+    "tuning": ""
+  },
+  {
+    "id": "m091",
+    "artist": "Stone Temple Pilots",
+    "title": "Plush",
+    "tuning": ""
+  },
+  {
+    "id": "m092",
+    "artist": "System Of A Down",
+    "title": "Aerials",
+    "tuning": "DROP B"
+  },
+  {
+    "id": "m093",
+    "artist": "Talking Heads",
+    "title": "Psycho Killer",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m094",
+    "artist": "The Calling",
+    "title": "Wherever You Will Go",
+    "tuning": "capo 2"
+  },
+  {
+    "id": "m095",
+    "artist": "The Cure",
+    "title": "Boys Don't Cry",
+    "tuning": ""
+  },
+  {
+    "id": "m096",
+    "artist": "The Cure",
+    "title": "Friday I'm In Love",
+    "tuning": ""
+  },
+  {
+    "id": "m097",
+    "artist": "The Offspring",
+    "title": "The Kids Aren't Alright",
+    "tuning": "1 TOM"
+  },
+  {
+    "id": "m098",
+    "artist": "The Police",
+    "title": "Every Breath You Take",
+    "tuning": "½ TOM - VS"
+  },
+  {
+    "id": "m099",
+    "artist": "Titãs",
+    "title": "Epitáfio",
+    "tuning": ""
+  },
+  {
+    "id": "m100",
+    "artist": "Titãs",
+    "title": "Pra Dizer Adeus",
+    "tuning": ""
+  },
+  {
+    "id": "m101",
+    "artist": "Titãs",
+    "title": "Flores",
+    "tuning": ""
+  },
+  {
+    "id": "m102",
+    "artist": "U2",
+    "title": "Vertigo",
+    "tuning": "1 tom"
+  },
+  {
+    "id": "m103",
+    "artist": "U2",
+    "title": "With Or Without You",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m104",
+    "artist": "Van Halen",
+    "title": "Ain't Talkin' 'Bout Love",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m105",
+    "artist": "Wando",
+    "title": "Fogo e Paixão",
+    "tuning": ""
+  },
+  {
+    "id": "m106",
+    "artist": "Within Temptation",
+    "title": "Titanium",
+    "tuning": ""
+  },
+  {
+    "id": "m107",
+    "artist": "Legião Urbana",
+    "title": "Que País é esse",
+    "tuning": ""
+  },
+  {
+    "id": "m108",
+    "artist": "Paralamas",
+    "title": "Aonde quer que eu vá",
+    "tuning": ""
+  },
+  {
+    "id": "m109",
+    "artist": "Charlie Brown Jr",
+    "title": "Lugar ao sol",
+    "tuning": "Lucas ½ TOM"
+  },
+  {
+    "id": "m110",
+    "artist": "Guns n' Roses",
+    "title": "Knocking on heaven's door",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m111",
+    "artist": "Paralamas",
+    "title": "Meu erro",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m112",
+    "artist": "Creedence",
+    "title": "Have you ever seen the rain",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m113",
+    "artist": "Capital Inicial",
+    "title": "Primeiros erros",
+    "tuning": ""
+  },
+  {
+    "id": "m114",
+    "artist": "Chitaozinho & Xororó",
+    "title": "Evidências",
+    "tuning": "Drop D"
+  },
+  {
+    "id": "m115",
+    "artist": "REM",
+    "title": "Losing my religion",
+    "tuning": ""
+  },
+  {
+    "id": "m116",
+    "artist": "Skid Row",
+    "title": "18 and Life",
+    "tuning": ""
+  },
+  {
+    "id": "m117",
+    "artist": "REM",
+    "title": "The one I love",
+    "tuning": ""
+  },
+  {
+    "id": "m118",
+    "artist": "Barão Vermelho",
+    "title": "Meus bons amigos",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m119",
+    "artist": "Paralamas do Sucesso",
+    "title": "Meu Erro",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m120",
+    "artist": "Morrisey",
+    "title": "Back on the chain gang",
+    "tuning": ""
+  },
+  {
+    "id": "m121",
+    "artist": "Santana",
+    "title": "Smooth",
+    "tuning": "VS"
+  },
+  {
+    "id": "m122",
+    "artist": "Ozzy Osbourne",
+    "title": "Mama I'm coming HOme",
+    "tuning": "1 TOM"
+  },
+  {
+    "id": "m123",
+    "artist": "Charlie Brown Jr",
+    "title": "Só por uma noite",
+    "tuning": ""
+  },
+  {
+    "id": "m124",
+    "artist": "Capital Inicial",
+    "title": "À SUA MANEIRA",
+    "tuning": ""
+  },
+  {
+    "id": "m125",
+    "artist": "Red Hot Chili Peppers",
+    "title": "OTHERSIDE",
+    "tuning": ""
+  },
+  {
+    "id": "m126",
+    "artist": "Red Hot Chili Peppers",
+    "title": "BY THE WAY",
+    "tuning": "DROP D"
+  },
+  {
+    "id": "m127",
+    "artist": "Michael Jackson",
+    "title": "BEAT IT",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m128",
+    "artist": "Bon Jovi",
+    "title": "MISUNDERSTOOD",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m129",
+    "artist": "Frejat",
+    "title": "POR VOCÊ",
+    "tuning": ""
+  },
+  {
+    "id": "m130",
+    "artist": "Ramones",
+    "title": "WHAT A WONDERFUL WORLD",
+    "tuning": ""
+  },
+  {
+    "id": "m131",
+    "artist": "AC/DC",
+    "title": "HIGHWAY TO HELL",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m132",
+    "artist": "Marilyn Manson",
+    "title": "Sweet Dreams",
+    "tuning": ""
+  },
+  {
+    "id": "m133",
+    "artist": "Van Halen",
+    "title": "Ain't talking 'bout love",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m134",
+    "artist": "Red Hot Chili Peppers",
+    "title": "Californication (Fabio JR)",
+    "tuning": ""
+  },
+  {
+    "id": "m135",
+    "artist": "Capital Inicial",
+    "title": "Mais, Natasha, etc.",
+    "tuning": ""
+  },
+  {
+    "id": "m136",
+    "artist": "Legião Urbana",
+    "title": "Será, tempo perdido, país",
+    "tuning": ""
+  },
+  {
+    "id": "m137",
+    "artist": "Ozzy Osbourn",
+    "title": "Mama I'm coming home",
+    "tuning": "1 TOM"
+  },
+  {
+    "id": "m138",
+    "artist": "Cazuza",
+    "title": "Exageradp",
+    "tuning": ""
+  },
+  {
+    "id": "m139",
+    "artist": "Chitãozinho e Xororó",
+    "title": "Evidências",
+    "tuning": "DROP D"
+  },
+  {
+    "id": "m140",
+    "artist": "Paralamas Do Sucesso",
+    "title": "AONDE QUER QUE EU VÁ",
+    "tuning": ""
+  },
+  {
+    "id": "m141",
+    "artist": "Fabio Jr/Red Hot",
+    "title": "Só Você/Californication",
+    "tuning": ""
+  },
+  {
+    "id": "m142",
+    "artist": "Joe Ramone",
+    "title": "What a wonderful world",
+    "tuning": ""
+  },
+  {
+    "id": "m143",
+    "artist": "U2",
+    "title": "With or wihout you",
+    "tuning": ""
+  },
+  {
+    "id": "m144",
+    "artist": "Red Hot Chili Peppers",
+    "title": "Californication (Fábio Jr intro)",
+    "tuning": ""
+  },
+  {
+    "id": "m145",
+    "artist": "Sidney Magal",
+    "title": "Meu sangue ferve + Sandra Rosa",
+    "tuning": ""
+  },
+  {
+    "id": "m146",
+    "artist": "Só Hoje",
+    "title": "Jota Quest",
+    "tuning": ""
+  },
+  {
+    "id": "m147",
+    "artist": "Billy Idol",
+    "title": "Dancng with myself",
+    "tuning": ""
+  },
+  {
+    "id": "m148",
+    "artist": "Jota Quest",
+    "title": "Do seu lado",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m149",
+    "artist": "Skank",
+    "title": "Vou deixar",
+    "tuning": "1 TOM"
+  },
+  {
+    "id": "m150",
+    "artist": "Psycho Killer",
+    "title": "Talking Heads",
+    "tuning": ""
+  },
+  {
+    "id": "m151",
+    "artist": "Morrissey",
+    "title": "Back on the chaing gang",
+    "tuning": ""
+  },
+  {
+    "id": "m152",
+    "artist": "Elvis Presley",
+    "title": "Suspiscious Minds",
+    "tuning": ""
+  },
+  {
+    "id": "m153",
+    "artist": "Creedence",
+    "title": "Have you ever",
+    "tuning": ""
+  },
+  {
+    "id": "m154",
+    "artist": "Mamonas",
+    "title": "Robocop gay",
+    "tuning": ""
+  },
+  {
+    "id": "m155",
+    "artist": "Sargento Brega",
+    "title": "Fogo e Paixão",
+    "tuning": ""
+  },
+  {
+    "id": "m156",
+    "artist": "Paralamas Do Sucesso",
+    "title": "Trac trac",
+    "tuning": ""
+  },
+  {
+    "id": "m157",
+    "artist": "Raimundos",
+    "title": "I Saw You Saying",
+    "tuning": ""
+  },
+  {
+    "id": "m158",
+    "artist": "The offispring",
+    "title": "The Kids Aren't Alright",
+    "tuning": "1 TOM"
+  },
+  {
+    "id": "m159",
+    "artist": "Red Hot Chili Peppers",
+    "title": "Californication",
+    "tuning": ""
+  },
+  {
+    "id": "m160",
+    "artist": "Sidney Magal",
+    "title": "Santa Rosa Madalena",
+    "tuning": ""
+  },
+  {
+    "id": "m161",
+    "artist": "Legião Urbana",
+    "title": "Ainda é cedo",
+    "tuning": ""
+  },
+  {
+    "id": "m162",
+    "artist": "The Cramberries",
+    "title": "Zombie",
+    "tuning": ""
+  },
+  {
+    "id": "m163",
+    "artist": "Pink Floyd",
+    "title": "Another Brick in the Wall",
+    "tuning": ""
+  },
+  {
+    "id": "m164",
+    "artist": "Lynyrd Skynyrd",
+    "title": "Sweet Home Alabama",
+    "tuning": ""
+  },
+  {
+    "id": "m165",
+    "artist": "Titãs",
+    "title": "Lugar nenhum",
+    "tuning": ""
+  },
+  {
+    "id": "m166",
+    "artist": "Sidney Magal",
+    "title": "Sangue + Santa Rosa",
+    "tuning": ""
+  },
+  {
+    "id": "m167",
+    "artist": "Chitãozinho& Xororó",
+    "title": "Evidências",
+    "tuning": "DROP D"
+  },
+  {
+    "id": "m168",
+    "artist": "Raimundos",
+    "title": "A mais pedida/Mulher de fases",
+    "tuning": ""
+  },
+  {
+    "id": "m169",
+    "artist": "Charlie Brown Jr",
+    "title": "Todas",
+    "tuning": ""
+  },
+  {
+    "id": "m170",
+    "artist": "Ramones",
+    "title": "Todas",
+    "tuning": ""
+  },
+  {
+    "id": "m171",
+    "artist": "Offspring",
+    "title": "The Kids aren't alright",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m172",
+    "artist": "Lynird Skynyrd",
+    "title": "Simple man",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m173",
+    "artist": "Capital Inicial",
+    "title": "Exagerado",
+    "tuning": ""
+  },
+  {
+    "id": "m174",
+    "artist": "CPM22",
+    "title": "Dias Atrás",
+    "tuning": ""
+  },
+  {
+    "id": "m175",
+    "artist": "Legião Urbana",
+    "title": "QUANDO O SOL BATER",
+    "tuning": ""
+  },
+  {
+    "id": "m176",
+    "artist": "Wando/Sgto Brega",
+    "title": "fogo e paixão",
+    "tuning": ""
+  },
+  {
+    "id": "m177",
+    "artist": "Barão Vermelho",
+    "title": "Exagerado",
+    "tuning": ""
+  },
+  {
+    "id": "m178",
+    "artist": "Queen",
+    "title": "We Will Rock You",
+    "tuning": "1 | 1 tom"
+  },
+  {
+    "id": "m179",
+    "artist": "Bom Jovi",
+    "title": "It's My Life",
+    "tuning": "½ TOM - VS"
+  },
+  {
+    "id": "m180",
+    "artist": "van halen",
+    "title": "ain't talking about love",
+    "tuning": "½ TOM"
+  },
+  {
+    "id": "m181",
+    "artist": "Morrison",
+    "title": "back on the chain gang",
+    "tuning": ""
+  }
+]

@@ -1,0 +1,226 @@
+{
+  "id": "emporio-66-2023-03-25",
+  "local": "Empório 66",
+  "date": "2023-03-25",
+  "entries": [
+    {
+      "type": "music",
+      "obs": "1 | Intro \"nova\"",
+      "extra": false,
+      "musicId": "m045"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m068"
+    },
+    {
+      "type": "music",
+      "obs": "2",
+      "extra": false,
+      "musicId": "m099"
+    },
+    {
+      "type": "music",
+      "obs": "2",
+      "extra": false,
+      "musicId": "m124"
+    },
+    {
+      "type": "music",
+      "obs": "2",
+      "extra": false,
+      "musicId": "m091"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m063"
+    },
+    {
+      "type": "music",
+      "obs": "2",
+      "extra": false,
+      "musicId": "m073"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m079"
+    },
+    {
+      "type": "music",
+      "obs": "5",
+      "extra": false,
+      "musicId": "m159"
+    },
+    {
+      "type": "music",
+      "obs": "2",
+      "extra": false,
+      "musicId": "m069"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m012"
+    },
+    {
+      "type": "music",
+      "obs": "2",
+      "extra": false,
+      "musicId": "m094"
+    },
+    {
+      "type": "music",
+      "obs": "4",
+      "extra": false,
+      "musicId": "m090"
+    },
+    {
+      "type": "music",
+      "obs": "1 | ½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m031"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m078"
+    },
+    {
+      "type": "music",
+      "obs": "2",
+      "extra": false,
+      "musicId": "m163"
+    },
+    {
+      "type": "music",
+      "obs": "1 | ½ TOM - VS",
+      "extra": false,
+      "color": "red",
+      "musicId": "m008"
+    },
+    {
+      "type": "music",
+      "obs": "3 | DROP D (Lucas)",
+      "extra": false,
+      "color": "black",
+      "musicId": "m002"
+    },
+    {
+      "type": "music",
+      "obs": "1 | DROP D (Lucas)",
+      "extra": false,
+      "color": "black",
+      "musicId": "m126"
+    },
+    {
+      "type": "music",
+      "obs": "1 | ½ TOM | Convidado",
+      "extra": false,
+      "color": "red",
+      "musicId": "m131"
+    },
+    {
+      "type": "music",
+      "obs": "1 | 1 tom",
+      "extra": false,
+      "color": "purple",
+      "musicId": "m178"
+    },
+    {
+      "type": "music",
+      "obs": "1 | 1 tom",
+      "extra": false,
+      "color": "purple",
+      "musicId": "m007"
+    },
+    {
+      "type": "music",
+      "obs": "4 | 3 refrões",
+      "extra": false,
+      "musicId": "m129"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m018"
+    },
+    {
+      "type": "music",
+      "obs": "2",
+      "extra": false,
+      "musicId": "m046"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m130"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m019"
+    },
+    {
+      "type": "music",
+      "obs": "2 | ½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m064"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m052"
+    },
+    {
+      "type": "music",
+      "obs": "1 | ½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m048"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m077"
+    },
+    {
+      "type": "music",
+      "obs": "4 | Apresentar",
+      "extra": false,
+      "musicId": "m015"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m113"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m044"
+    },
+    {
+      "type": "music",
+      "obs": "1",
+      "extra": false,
+      "musicId": "m023"
+    }
+  ]
+}

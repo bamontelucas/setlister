@@ -1,0 +1,264 @@
+{
+  "id": "napoleao-2024-04-06",
+  "local": "Napoleão",
+  "date": "2024-04-06",
+  "entries": [
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m132"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m046"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM (Lucas)",
+      "extra": false,
+      "color": "blue",
+      "musicId": "m016"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m095"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m099"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m156"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m079"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m018"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m157"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m110"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m120"
+    },
+    {
+      "type": "music",
+      "obs": "1 TOM (Danilo)",
+      "extra": false,
+      "color": "purple",
+      "musicId": "m049"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m024"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m106"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m129"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m094"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m031"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m036"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m035"
+    },
+    {
+      "type": "music",
+      "obs": "1 TOM",
+      "extra": false,
+      "color": "purple",
+      "musicId": "m122"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m037"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m008"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM",
+      "extra": false,
+      "color": "red",
+      "musicId": "m098"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m012"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m019"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m005"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m045"
+    },
+    {
+      "type": "music",
+      "obs": "1 TOM",
+      "extra": false,
+      "color": "purple",
+      "musicId": "m158"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m050"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m093"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m083"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m155"
+    },
+    {
+      "type": "music",
+      "obs": "DROP D",
+      "extra": false,
+      "color": "blue",
+      "musicId": "m114"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m052"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": false,
+      "musicId": "m044"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": true,
+      "musicId": "m130"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": true,
+      "musicId": "m112"
+    },
+    {
+      "type": "music",
+      "obs": "½ TOM (Lucas)",
+      "extra": true,
+      "color": "blue",
+      "musicId": "m048"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": true,
+      "musicId": "m113"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": true,
+      "musicId": "m015"
+    },
+    {
+      "type": "music",
+      "obs": "",
+      "extra": true,
+      "musicId": "m077"
+    }
+  ]
+}
