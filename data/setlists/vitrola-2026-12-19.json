@@ -2,5 +2,12 @@
   "id": "vitrola-2026-12-19",
   "local": "Vitrola",
   "date": "2026-12-19",
-  "entries": []
+  "entries": [
+    {
+      "type": "music",
+      "musicId": "m121",
+      "obs": "VS",
+      "extra": false
+    }
+  ]
 }
