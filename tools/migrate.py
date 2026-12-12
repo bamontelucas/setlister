@@ -2,7 +2,8 @@
 """Migra setlist.xlsx e Repertório Missing Call.xlsx para os JSONs em data/.
 
 Uso: python3 tools/migrate.py
-Somente stdlib. Reexecutável (sobrescreve data/).
+Somente stdlib. ATENÇÃO: sobrescreve data/ do zero — desfaz todas as
+limpezas/edições feitas no app. Só rode para regenerar do zero.
 """
 import json
 import re
@@ -16,8 +17,8 @@ ROOT = Path(__file__).resolve().parent.parent
 NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 R_NS = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
 
-SETLIST_XLSX = ROOT / "setlist.xlsx"
-REPERTORIO_XLSX = ROOT / "Repertório Missing Call.xlsx"
+SETLIST_XLSX = ROOT / "tools" / "setlist.xlsx"
+REPERTORIO_XLSX = ROOT / "tools" / "Repertório Missing Call.xlsx"
 DATA_DIR = ROOT / "data"
 SETLISTS_DIR = DATA_DIR / "setlists"
 
