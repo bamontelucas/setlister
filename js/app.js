@@ -301,11 +301,15 @@ function bindEditor(root) {
     rerender();
   });
 
-  function rerender() {
+  function render() {
     listEl.innerHTML = sl.entries.map((e, i) => entryRowHtml(e, i, sl.entries.length)).join('');
     bindRows();
-    Store.saveSetlist(sl);
     renderPrintArea();
+  }
+
+  function rerender() {
+    render();
+    Store.saveSetlist(sl);
   }
 
   function bindRows() {
@@ -382,7 +386,7 @@ function bindEditor(root) {
     if (Store.deleteSetlist(sl.id)) location.hash = '#/setlists';
   };
 
-  rerender();
+  render();
 }
 
 function viewSetlist(root, id) {
