@@ -33,7 +33,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m125"
+      "musicId": "m082"
     },
     {
       "type": "music",
@@ -160,7 +160,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m159"
+      "musicId": "m081"
     },
     {
       "type": "music",
@@ -241,7 +241,7 @@
       "obs": "½ TOM",
       "extra": true,
       "color": "red",
-      "musicId": "m110"
+      "musicId": "m033"
     },
     {
       "type": "music",

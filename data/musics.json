@@ -48,12 +48,6 @@
     "tuning": "½ TOM"
   },
   {
-    "id": "m009",
-    "artist": "Capital Inicial",
-    "title": "À Sua Maneira (De Música Ligeira)",
-    "tuning": ""
-  },
-  {
     "id": "m010",
     "artist": "Capital Inicial",
     "title": "Eu vou estar",
@@ -69,12 +63,6 @@
     "id": "m012",
     "artist": "Capital Inicial",
     "title": "Natasha",
-    "tuning": ""
-  },
-  {
-    "id": "m013",
-    "artist": "Capital Inicial",
-    "title": "Primeiros Erros (Chove)",
     "tuning": ""
   },
   {
@@ -198,12 +186,6 @@
     "tuning": "½ TOM"
   },
   {
-    "id": "m034",
-    "artist": "Guns N' Roses",
-    "title": "Used To Love Her",
-    "tuning": ""
-  },
-  {
     "id": "m035",
     "artist": "Ira!",
     "title": "Envelheço na Cidade",
@@ -315,12 +297,6 @@
     "id": "m053",
     "artist": "Mamonas Assassinas",
     "title": "Chopis Centis",
-    "tuning": ""
-  },
-  {
-    "id": "m054",
-    "artist": "Marilyn Manson",
-    "title": "Sweet Dreams (Are Made Of This)",
     "tuning": ""
   },
   {
@@ -510,12 +486,6 @@
     "tuning": ""
   },
   {
-    "id": "m086",
-    "artist": "Se Fosse Rock (Chitãozinho e Xororó)",
-    "title": "Evidências",
-    "tuning": ""
-  },
-  {
     "id": "m087",
     "artist": "Sidnei Magal",
     "title": "O Meu Sangue Ferve Por Você",
@@ -636,42 +606,6 @@
     "tuning": ""
   },
   {
-    "id": "m107",
-    "artist": "Legião Urbana",
-    "title": "Que País é esse",
-    "tuning": ""
-  },
-  {
-    "id": "m108",
-    "artist": "Paralamas",
-    "title": "Aonde quer que eu vá",
-    "tuning": ""
-  },
-  {
-    "id": "m109",
-    "artist": "Charlie Brown Jr",
-    "title": "Lugar ao sol",
-    "tuning": "Lucas ½ TOM"
-  },
-  {
-    "id": "m110",
-    "artist": "Guns n' Roses",
-    "title": "Knocking on heaven's door",
-    "tuning": "½ TOM"
-  },
-  {
-    "id": "m111",
-    "artist": "Paralamas",
-    "title": "Meu erro",
-    "tuning": "½ TOM"
-  },
-  {
-    "id": "m112",
-    "artist": "Creedence",
-    "title": "Have you ever seen the rain",
-    "tuning": "½ TOM"
-  },
-  {
     "id": "m113",
     "artist": "Capital Inicial",
     "title": "Primeiros erros",
@@ -684,33 +618,15 @@
     "tuning": "Drop D"
   },
   {
-    "id": "m115",
-    "artist": "REM",
-    "title": "Losing my religion",
-    "tuning": ""
-  },
-  {
     "id": "m116",
     "artist": "Skid Row",
     "title": "18 and Life",
     "tuning": ""
   },
   {
-    "id": "m117",
-    "artist": "REM",
-    "title": "The one I love",
-    "tuning": ""
-  },
-  {
     "id": "m118",
     "artist": "Barão Vermelho",
     "title": "Meus bons amigos",
-    "tuning": "½ TOM"
-  },
-  {
-    "id": "m119",
-    "artist": "Paralamas do Sucesso",
-    "title": "Meu Erro",
     "tuning": "½ TOM"
   },
   {
@@ -726,34 +642,10 @@
     "tuning": "VS"
   },
   {
-    "id": "m122",
-    "artist": "Ozzy Osbourne",
-    "title": "Mama I'm coming HOme",
-    "tuning": "1 TOM"
-  },
-  {
-    "id": "m123",
-    "artist": "Charlie Brown Jr",
-    "title": "Só por uma noite",
-    "tuning": ""
-  },
-  {
     "id": "m124",
     "artist": "Capital Inicial",
     "title": "À SUA MANEIRA",
     "tuning": ""
-  },
-  {
-    "id": "m125",
-    "artist": "Red Hot Chili Peppers",
-    "title": "OTHERSIDE",
-    "tuning": ""
-  },
-  {
-    "id": "m126",
-    "artist": "Red Hot Chili Peppers",
-    "title": "BY THE WAY",
-    "tuning": "DROP D"
   },
   {
     "id": "m127",
@@ -792,51 +684,9 @@
     "tuning": ""
   },
   {
-    "id": "m133",
-    "artist": "Van Halen",
-    "title": "Ain't talking 'bout love",
-    "tuning": "½ TOM"
-  },
-  {
     "id": "m134",
     "artist": "Red Hot Chili Peppers",
-    "title": "Californication (Fabio JR)",
-    "tuning": ""
-  },
-  {
-    "id": "m135",
-    "artist": "Capital Inicial",
-    "title": "Mais, Natasha, etc.",
-    "tuning": ""
-  },
-  {
-    "id": "m136",
-    "artist": "Legião Urbana",
-    "title": "Será, tempo perdido, país",
-    "tuning": ""
-  },
-  {
-    "id": "m137",
-    "artist": "Ozzy Osbourn",
-    "title": "Mama I'm coming home",
-    "tuning": "1 TOM"
-  },
-  {
-    "id": "m138",
-    "artist": "Cazuza",
-    "title": "Exageradp",
-    "tuning": ""
-  },
-  {
-    "id": "m139",
-    "artist": "Chitãozinho e Xororó",
-    "title": "Evidências",
-    "tuning": "DROP D"
-  },
-  {
-    "id": "m140",
-    "artist": "Paralamas Do Sucesso",
-    "title": "AONDE QUER QUE EU VÁ",
+    "title": "Californication (Fábio Jr intro)",
     "tuning": ""
   },
   {
@@ -846,39 +696,9 @@
     "tuning": ""
   },
   {
-    "id": "m142",
-    "artist": "Joe Ramone",
-    "title": "What a wonderful world",
-    "tuning": ""
-  },
-  {
-    "id": "m143",
-    "artist": "U2",
-    "title": "With or wihout you",
-    "tuning": ""
-  },
-  {
-    "id": "m144",
-    "artist": "Red Hot Chili Peppers",
-    "title": "Californication (Fábio Jr intro)",
-    "tuning": ""
-  },
-  {
     "id": "m145",
     "artist": "Sidney Magal",
     "title": "Meu sangue ferve + Sandra Rosa",
-    "tuning": ""
-  },
-  {
-    "id": "m146",
-    "artist": "Só Hoje",
-    "title": "Jota Quest",
-    "tuning": ""
-  },
-  {
-    "id": "m147",
-    "artist": "Billy Idol",
-    "title": "Dancng with myself",
     "tuning": ""
   },
   {
@@ -894,69 +714,9 @@
     "tuning": "1 TOM"
   },
   {
-    "id": "m150",
-    "artist": "Psycho Killer",
-    "title": "Talking Heads",
-    "tuning": ""
-  },
-  {
-    "id": "m151",
-    "artist": "Morrissey",
-    "title": "Back on the chaing gang",
-    "tuning": ""
-  },
-  {
-    "id": "m152",
-    "artist": "Elvis Presley",
-    "title": "Suspiscious Minds",
-    "tuning": ""
-  },
-  {
-    "id": "m153",
-    "artist": "Creedence",
-    "title": "Have you ever",
-    "tuning": ""
-  },
-  {
-    "id": "m154",
-    "artist": "Mamonas",
-    "title": "Robocop gay",
-    "tuning": ""
-  },
-  {
     "id": "m155",
     "artist": "Sargento Brega",
     "title": "Fogo e Paixão",
-    "tuning": ""
-  },
-  {
-    "id": "m156",
-    "artist": "Paralamas Do Sucesso",
-    "title": "Trac trac",
-    "tuning": ""
-  },
-  {
-    "id": "m157",
-    "artist": "Raimundos",
-    "title": "I Saw You Saying",
-    "tuning": ""
-  },
-  {
-    "id": "m158",
-    "artist": "The offispring",
-    "title": "The Kids Aren't Alright",
-    "tuning": "1 TOM"
-  },
-  {
-    "id": "m159",
-    "artist": "Red Hot Chili Peppers",
-    "title": "Californication",
-    "tuning": ""
-  },
-  {
-    "id": "m160",
-    "artist": "Sidney Magal",
-    "title": "Santa Rosa Madalena",
     "tuning": ""
   },
   {
@@ -967,14 +727,8 @@
   },
   {
     "id": "m162",
-    "artist": "The Cramberries",
+    "artist": "The Cranberries",
     "title": "Zombie",
-    "tuning": ""
-  },
-  {
-    "id": "m163",
-    "artist": "Pink Floyd",
-    "title": "Another Brick in the Wall",
     "tuning": ""
   },
   {
@@ -996,69 +750,9 @@
     "tuning": ""
   },
   {
-    "id": "m167",
-    "artist": "Chitãozinho& Xororó",
-    "title": "Evidências",
-    "tuning": "DROP D"
-  },
-  {
-    "id": "m168",
-    "artist": "Raimundos",
-    "title": "A mais pedida/Mulher de fases",
-    "tuning": ""
-  },
-  {
-    "id": "m169",
-    "artist": "Charlie Brown Jr",
-    "title": "Todas",
-    "tuning": ""
-  },
-  {
-    "id": "m170",
-    "artist": "Ramones",
-    "title": "Todas",
-    "tuning": ""
-  },
-  {
-    "id": "m171",
-    "artist": "Offspring",
-    "title": "The Kids aren't alright",
-    "tuning": "½ TOM"
-  },
-  {
-    "id": "m172",
-    "artist": "Lynird Skynyrd",
-    "title": "Simple man",
-    "tuning": "½ TOM"
-  },
-  {
-    "id": "m173",
-    "artist": "Capital Inicial",
-    "title": "Exagerado",
-    "tuning": ""
-  },
-  {
-    "id": "m174",
-    "artist": "CPM22",
-    "title": "Dias Atrás",
-    "tuning": ""
-  },
-  {
-    "id": "m175",
-    "artist": "Legião Urbana",
-    "title": "QUANDO O SOL BATER",
-    "tuning": ""
-  },
-  {
     "id": "m176",
     "artist": "Wando/Sgto Brega",
     "title": "fogo e paixão",
-    "tuning": ""
-  },
-  {
-    "id": "m177",
-    "artist": "Barão Vermelho",
-    "title": "Exagerado",
     "tuning": ""
   },
   {
@@ -1066,23 +760,5 @@
     "artist": "Queen",
     "title": "We Will Rock You",
     "tuning": "1 | 1 tom"
-  },
-  {
-    "id": "m179",
-    "artist": "Bom Jovi",
-    "title": "It's My Life",
-    "tuning": "½ TOM - VS"
-  },
-  {
-    "id": "m180",
-    "artist": "van halen",
-    "title": "ain't talking about love",
-    "tuning": "½ TOM"
-  },
-  {
-    "id": "m181",
-    "artist": "Morrison",
-    "title": "back on the chain gang",
-    "tuning": ""
   }
 ]

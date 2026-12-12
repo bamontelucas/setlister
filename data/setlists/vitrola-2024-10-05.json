@@ -20,7 +20,7 @@
       "obs": "½ TOM",
       "extra": false,
       "color": "red",
-      "musicId": "m119"
+      "musicId": "m064"
     },
     {
       "type": "music",
@@ -108,14 +108,14 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m151"
+      "musicId": "m120"
     },
     {
       "type": "music",
       "obs": "1 tom",
       "extra": false,
       "color": "blue",
-      "musicId": "m122"
+      "musicId": "m066"
     },
     {
       "type": "music",
@@ -154,7 +154,7 @@
       "obs": "DROP D",
       "extra": false,
       "color": "purple",
-      "musicId": "m126"
+      "musicId": "m080"
     },
     {
       "type": "music",
@@ -178,7 +178,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m152"
+      "musicId": "m027"
     },
     {
       "type": "music",
@@ -240,7 +240,7 @@
       "type": "music",
       "obs": "",
       "extra": true,
-      "musicId": "m107"
+      "musicId": "m045"
     },
     {
       "type": "music",
@@ -258,13 +258,13 @@
       "type": "music",
       "obs": "",
       "extra": true,
-      "musicId": "m153"
+      "musicId": "m023"
     },
     {
       "type": "music",
       "obs": "",
       "extra": true,
-      "musicId": "m154"
+      "musicId": "m052"
     },
     {
       "type": "music",

@@ -20,7 +20,7 @@
       "obs": "½ TOM",
       "extra": false,
       "color": "red",
-      "musicId": "m119"
+      "musicId": "m064"
     },
     {
       "type": "music",
@@ -77,7 +77,7 @@
       "obs": "1 tom",
       "extra": false,
       "color": "blue",
-      "musicId": "m122"
+      "musicId": "m066"
     },
     {
       "type": "music",
@@ -121,7 +121,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m107"
+      "musicId": "m045"
     },
     {
       "type": "music",
@@ -226,7 +226,7 @@
       "type": "music",
       "obs": "",
       "extra": true,
-      "musicId": "m112"
+      "musicId": "m023"
     },
     {
       "type": "music",

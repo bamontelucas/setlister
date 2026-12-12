@@ -153,7 +153,7 @@
       "obs": "½ TOM",
       "extra": false,
       "color": "red",
-      "musicId": "m110"
+      "musicId": "m033"
     },
     {
       "type": "music",
@@ -215,7 +215,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m157"
+      "musicId": "m076"
     },
     {
       "type": "music",
@@ -234,7 +234,7 @@
       "type": "music",
       "obs": "Apresentar",
       "extra": false,
-      "musicId": "m177"
+      "musicId": "m015"
     },
     {
       "type": "music",

@@ -44,7 +44,7 @@
       "obs": "½ TOM",
       "extra": false,
       "color": "red",
-      "musicId": "m110"
+      "musicId": "m033"
     },
     {
       "type": "music",
@@ -87,7 +87,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m126"
+      "musicId": "m080"
     },
     {
       "type": "music",
@@ -120,7 +120,7 @@
       "obs": "1 TOM",
       "extra": false,
       "color": "blue",
-      "musicId": "m122"
+      "musicId": "m066"
     },
     {
       "type": "music",
@@ -234,16 +234,12 @@
       "musicId": "m078"
     },
     {
-      "type": "music",
-      "obs": "",
-      "extra": true,
-      "musicId": "m135"
+      "type": "separator",
+      "label": "Capital Inicial — Mais, Natasha, etc."
     },
     {
-      "type": "music",
-      "obs": "",
-      "extra": true,
-      "musicId": "m136"
+      "type": "separator",
+      "label": "Legião Urbana — Será, tempo perdido, país"
     },
     {
       "type": "music",
@@ -267,7 +263,7 @@
       "type": "music",
       "obs": "",
       "extra": true,
-      "musicId": "m111"
+      "musicId": "m064"
     },
     {
       "type": "music",

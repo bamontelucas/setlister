@@ -31,7 +31,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m125"
+      "musicId": "m082"
     },
     {
       "type": "music",
@@ -43,7 +43,7 @@
       "type": "music",
       "obs": "½ TOM",
       "extra": false,
-      "musicId": "m119"
+      "musicId": "m064"
     },
     {
       "type": "music",
@@ -67,7 +67,7 @@
       "type": "music",
       "obs": "DROP D",
       "extra": false,
-      "musicId": "m126"
+      "musicId": "m080"
     },
     {
       "type": "music",
@@ -205,7 +205,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m112"
+      "musicId": "m023"
     }
   ]
 }

@@ -7,7 +7,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m107"
+      "musicId": "m045"
     },
     {
       "type": "music",
@@ -31,7 +31,7 @@
       "type": "music",
       "obs": "",
       "extra": false,
-      "musicId": "m159"
+      "musicId": "m081"
     },
     {
       "type": "music",
@@ -52,7 +52,7 @@
       "obs": "½ TOM",
       "extra": false,
       "color": "red",
-      "musicId": "m110"
+      "musicId": "m033"
     },
     {
       "type": "music",
@@ -117,7 +117,7 @@
       "obs": "DROP D (Lucas)",
       "extra": false,
       "color": "#b50d7d",
-      "musicId": "m126"
+      "musicId": "m080"
     },
     {
       "type": "music",

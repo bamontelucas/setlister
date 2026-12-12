@@ -146,7 +146,7 @@
       "obs": "DROP D (Lucas)",
       "extra": false,
       "color": "black",
-      "musicId": "m126"
+      "musicId": "m080"
     },
     {
       "type": "music",
@@ -245,7 +245,7 @@
       "obs": "½ TOM",
       "extra": true,
       "color": "red",
-      "musicId": "m110"
+      "musicId": "m033"
     },
     {
       "type": "music",
